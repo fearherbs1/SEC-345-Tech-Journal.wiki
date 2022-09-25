@@ -1,0 +1,1 @@
+Welcome to my SEC-345 Tech Journal!
