@@ -5,8 +5,11 @@
 * Deals with the privacy of patient health information
 * Any entity that deals with health information within the united states must comply with this regulation ex: healthcare providers, insurance companies ect.
 * Control Example: Patient health data must be encrypted at rest.
-* 
-
+* Enforcement mechanisms include the HHS office within the government
+* Punishments can lead from fines to full loses of medical practice licenses
+* Can be hard to comply with due to the low spending in the health sector on tech and old equipment.
+* Benefits: Keeps all private health info private with severe consequences if any data is leaked
+* Drawbacks: You do not have any standing to sue if your data is leaked, only the HHS office can charge the offending entity
 
 # Payment Card Industry Data Security Standard (PCI-DSS)
 
