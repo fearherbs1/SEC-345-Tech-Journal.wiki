@@ -24,3 +24,7 @@ The right to request your data (Must be in a standardized format!)
 
 * Example of control & Requirement: Article 5 Section C
 “Personal data shall be: adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimization’)”
+
+* Pretty Difficult to comply to given the broadness of the regulations, especially for organizations at scale.
+* Benefits include helping protect EU citizens data
+* Drawbacks include a huge hit to companies that deal in data research and sales.
