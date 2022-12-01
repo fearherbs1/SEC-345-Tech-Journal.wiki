@@ -24,6 +24,11 @@
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
+## GLBA
+* Enacted in NOV of 1999
+* This act deals with privacy of information used by financial institutions
+* All financial institutions that deal with services such as loans, investment advice, insurance, ect. must comply
+* Once cybersecurity requirement is encryption to protect customer entered data on loan applications.
 
 
 # General Data Protection Regulation
