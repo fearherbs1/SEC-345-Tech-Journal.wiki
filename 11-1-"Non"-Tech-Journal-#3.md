@@ -28,8 +28,22 @@
 * Enacted in NOV of 1999
 * This act deals with privacy of information used by financial institutions
 * All financial institutions that deal with services such as loans, investment advice, insurance, ect. must comply
-* Once cybersecurity requirement is encryption to protect customer entered data on loan applications.
+* One cybersecurity requirement is encryption to protect customer entered data on loan applications.
+* Given that this is a law the FTC enforces regulations
+* Can be hard due to the many requirements
+* Benefits include preventing financial institutions from leaking customer financial data
+* drawbacks The Customer must opt out, they are not protected by default
 
+## SOX
+* Enacted in July of 2002
+* Made to reduce conflict of interest and stop corporate financial fraud.
+* All publicly traded companies must comply with SOX
+* One specific control includes reporting financials to investors at the end of each quarter.
+* SOX enforcement is done by the Security and exchanges commission
+* Penalties include up to 20 years in prison and upwards of 5 Million in fins.
+* Can be hard to comply with as some companies do not want to show bad results to shareholders.
+* Benefits include preventing acts such as insider trading and conflict of interest within companies.
+* One drawback is these requirements is the requirement of additional financial audits for public companies.
 
 # General Data Protection Regulation
 
