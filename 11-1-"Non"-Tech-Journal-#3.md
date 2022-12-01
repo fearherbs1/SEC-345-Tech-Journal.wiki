@@ -1,1 +1,26 @@
-qwer
+# Health Insurance Portability and Accountability Act (HIPAA)
+
+
+
+# Payment Card Industry Data Security Standard (PCI-DSS)
+
+
+# Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
+
+
+
+# General Data Protection Regulation
+
+* Has been in development for a long time (Since 2012)
+* Takes effect in 2018
+* “General Data Protection Regulation”
+* Provides rights to your data:
+The right to be forgotten (delete data upon request)
+The right to see or change your own data.
+The right to know if the data has been leaked. 
+The right to object to specific types of data processing (Automated systems)
+The right to request your data (Must be in a standardized format!)
+* “Any organization that processes the personal data of people in the EU must comply with the GDPR.”
+
+* Example of control & Requirement: Article 5 Section C
+“Personal data shall be: adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimization’)”
