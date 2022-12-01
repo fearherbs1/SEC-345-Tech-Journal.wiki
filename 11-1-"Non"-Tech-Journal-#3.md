@@ -15,8 +15,12 @@
 
 * First put into place in Dec of 2001
 * Jointly created by Visa, MasterCard, AMEX, & Discover
-* You are required to comly to these regulations to process credit card payments, but it is not a US law
-* 
+* PCI-DSS is a standard regarding with the safe usage and transmission of payment information.
+* You are required to comply to these regulations to process credit card payments, but it is not a US law
+* Enforcement includes massive fines by payment processes that scale based on business size and income.
+* Can be hard for businesses to comply, especially small businesses. due to this many businesses outsource their payment processing.
+* Benefits: Keeps payment data safe when a customer decides to use a card for a purchase
+* Drawbacks: The requirements are technical and it can be hard for non technical business owners to understand them.
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
