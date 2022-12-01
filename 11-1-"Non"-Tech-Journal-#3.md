@@ -13,6 +13,10 @@
 
 # Payment Card Industry Data Security Standard (PCI-DSS)
 
+* First put into place in Dec of 2001
+* Jointly created by Visa, MasterCard, AMEX, & Discover
+* You are required to comly to these regulations to process credit card payments, but it is not a US law
+* 
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 
