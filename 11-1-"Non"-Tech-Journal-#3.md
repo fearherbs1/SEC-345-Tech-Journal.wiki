@@ -1,5 +1,11 @@
 # Health Insurance Portability and Accountability Act (HIPAA)
 
+* First enacted in Aug of 1996
+* Last updated in 2013
+* Deals with the privacy of patient health information
+* Any entity that deals with health information within the united states must comply with this regulation ex: healthcare providers, insurance companies ect.
+* Control Example: Patient health data must be encrypted at rest.
+* 
 
 
 # Payment Card Industry Data Security Standard (PCI-DSS)
