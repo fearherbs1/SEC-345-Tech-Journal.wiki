@@ -122,6 +122,31 @@ Bandwagon effect
 **Halo effect**
 
 
+A data breach is defined "The unauthorized transfer of information from an information system."
+True
+
+
+Which of these are examples of malicious cyber activity?
+Theft of data
+Data breaches
+Denial of service attacks
+
+
+Are the adverse effects of risk to an organization objective, subjective, both, or neither?
+objective and subjective (both)
+
+What does cyber insurance cover?
+liability for a data breach involving sensitive customer information
+
+
+___ Bias occurs when an evaluation is made of someone based on their body language personal appearance or style of
+dress
+Conformity
+
+
+
+
+
 
 
 
